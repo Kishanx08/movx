@@ -40,6 +40,7 @@ MovX for Android tells you inside the app when a newer version is available. See
 
 - **Ad and popup blocking** built in (uBlock Origin on Windows, a domain block list on Android).
 - **Movies and TV** powered by TMDB metadata, with several playback servers to switch between if one is down.
+- **Anime** from MyAnimeList, with sub or dub, auto skip and auto next episode.
 - **Accounts** with Continue Watching and a personal watch list that follows you across devices.
 - **Watch Party** rooms to watch in sync with friends.
 - **Windows extras:** Picture-in-Picture mini player, Discord Rich Presence, in-app update and version switcher.
